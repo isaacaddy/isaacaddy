@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=210&section=header&text=Isaac%20Addy%20Asare&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20TypeScript%20%26%20Next.js%20%E2%80%A2%20Builder&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://res.cloudinary.com/ibfwmmlj/image/upload/v1797067748/Gemini_Generated_Image_4vkg5n4vkg5n4vkg.jpg" width="100%" alt="Header Banner" />
 </div>
 
 <!-- Typing Subtitle -->
